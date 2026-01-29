@@ -31,7 +31,7 @@
     "generate:types": "supabase gen types typescript --local > ./supabase/functions/common/database-types.ts"
   },
   "devDependencies": {
-    "eslint": "^8.57.0",
+    "eslint": "^9.26.0",
     "eslint-config-custom": "*",
     "prettier": "^4.0.0-alpha.8",
     "prettier-plugin-sql-cst": "^0.11.0",
