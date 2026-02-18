@@ -42,7 +42,7 @@
     "@zip.js/zip.js": "^2.7.29",
     "ai": "^2.2.31",
     "ai-commands": "*",
-    "ajv": "^8.6.3",
+    "ajv": "^8.18.0",
     "awesome-debounce-promise": "^2.1.0",
     "clsx": "^1.2.1",
     "common": "*",
